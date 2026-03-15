@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    top: 0;
+    box-sizing: border-box;
+    font-family: Raleway;
+}
+p{
+    text-align: center;
+}
+body{
+    background: url(./Valantin/2.jpg);
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+}
+#all{
+      border-radius: 20px;
+    background: transparent;
+    border: 2px solid rgb(248, 248, 248);
+    backdrop-filter: blur(20px);
+    padding:25px ;
+    width: 450px;
+    align-items: center;
+    display: flexbox;
+}
+input{
+    width: 70%;
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+}
+@media screen {max-width: ;
+    
+}
+
+#new{
+       border-radius: 20px;
+    background: transparent;
+    border: 2px solid rgb(248, 248, 248);
+    backdrop-filter: blur(20px);
+    padding:25px ;
+    width: 450px;
+    align-items: center;
+    display: flexbox;
+}
+
+#bt{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    gap: 10px;
+    transform: translate(0.4 eases);
+}
+#bt :hover{
+     background: transparent;
+    color: white;
+    border: 2px whitesmoke solid;
+    transform: scale(0.5s);
+    transition: 0.5sp;
+}
+button{
+    background: white;
+    color: pink;
+    font-style: bold;
+    border: none;
+    width: 70px;
+    height: 30px;
+    border-radius: 45%;
+}
